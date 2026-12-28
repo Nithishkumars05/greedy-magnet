@@ -2,7 +2,7 @@
 
 A one-thumb arcade game. Lower a magnet into a dark pit, grab as much junk as you dare, and get it home before the rope snaps.
 
-**[Play it in your browser](https://nithishkumars05.github.io/greedy-magnet/)** (phone or computer, nothing to install)
+**[Play it in your browser](https://nithishkumar01.itch.io/greedy-magnet)** (phone or computer, nothing to install)
 
 ![Gameplay: start, a greedy haul, and a new find](docs/gameplay.png)
 
